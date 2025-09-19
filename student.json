@@ -1,0 +1,582 @@
+[
+  {
+    "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRij6dtiHizH96qpCOe8WeXXP3yLyQJkPdGVg&s",
+    "student": {
+      "student_id": "ST10001",
+      "name": "Dara",
+      "gender": "Male",
+      "dob": "2004-05-12",
+      "email": "dara@example.com",
+      "phone": "012345678",
+      "academic": {
+        "year": "Year 1",
+        "major": "Computer Science",
+        "gpa": 3.65,
+        "courses": [
+          {"code": "ETEC CENTER", "name": "Programming I"},
+          {"code": "RUPP", "name": "Database Systems"}
+        ]
+      },
+      "attendance": {
+        "2025-09-15": "Present",
+        "2025-09-16": "Absent"
+      },
+      "finance": {
+        "tuition_fee": 500,
+        "paid": 300,
+        "balance": 200
+      }
+    }
+  },
+  {
+    "photo": "https://img.freepik.com/free-photo/close-up-beautiful-woman-smiling_23-2148369437.jpg",
+    "student": {
+      "student_id": "ST10002",
+      "name": "Vanna",
+      "gender": "Female",
+      "dob": "2003-08-21",
+      "email": "vanna@example.com",
+      "phone": "012398765",
+      "academic": {
+        "year": "Year 1",
+        "major": "Computer Science",
+        "gpa": 3.78,
+        "courses": [
+          {"code": "ETEC CENTER", "name": "Programming II"},
+          {"code": "RUPP", "name": "Database Management"}
+        ]
+      },
+      "attendance": {
+        "2025-09-15": "Present",
+        "2025-09-16": "Present"
+      },
+      "finance": {
+        "tuition_fee": 500,
+        "paid": 400,
+        "balance": 100
+      }
+    }
+  },
+  {
+    "photo": "https://img.freepik.com/free-photo/portrait-delighted-hipster-male-student-with-crisp-hair_176532-8157.jpg?semt=ais_incoming&w=740&q=80",
+    "student": {
+      "student_id": "ST10003",
+      "name": "Rithy",
+      "gender": "Male",
+      "dob": "2002-05-10",
+      "email": "rithy@example.com",
+      "phone": "012367890",
+      "academic": {
+        "year": "Year 1",
+        "major": "Computer Science",
+        "gpa": 3.50,
+        "courses": [
+          {"code": "ETEC CENTER", "name": "Programming I"},
+          {"code": "RUPP", "name": "Database Systems"}
+        ]
+      },
+      "attendance": {
+        "2025-09-15": "Absent",
+        "2025-09-16": "Present"
+      },
+      "finance": {
+        "tuition_fee": 500,
+        "paid": 350,
+        "balance": 150
+      }
+    }
+  },
+  {
+    "photo": "https://publichealth.uga.edu/wp-content/uploads/2020/01/Thomas-Cameron_Student_Profile.jpg",
+    "student": {
+      "student_id": "ST10004",
+      "name": "Sovann",
+      "gender": "Male",
+      "dob": "2004-03-15",
+      "email": "sovann@example.com",
+      "phone": "012334455",
+      "academic": {
+        "year": "Year 1",
+        "major": "Computer Science",
+        "gpa": 3.60,
+        "courses": [
+          {"code": "ETEC CENTER", "name": "Web Development"},
+          {"code": "RUPP", "name": "Database Systems"}
+        ]
+      },
+      "attendance": {
+        "2025-09-15": "Present",
+        "2025-09-16": "Absent"
+      },
+      "finance": {
+        "tuition_fee": 500,
+        "paid": 250,
+        "balance": 250
+      }
+    }
+  },
+  {
+    "photo": "https://static.vecteezy.com/system/resources/previews/038/567/883/non_2x/ai-generated-asian-male-student-smiling-happily-png.png",
+    "student": {
+      "student_id": "ST10005",
+      "name": "Piseth",
+      "gender": "Male",
+      "dob": "2003-12-01",
+      "email": "piseth@example.com",
+      "phone": "012399988",
+      "academic": {
+        "year": "Year 1",
+        "major": "Computer Science",
+        "gpa": 3.70,
+        "courses": [
+          {"code": "ETEC CENTER", "name": "Programming I"},
+          {"code": "RUPP", "name": "Database Management"}
+        ]
+      },
+      "attendance": {
+        "2025-09-15": "Present",
+        "2025-09-16": "Present"
+      },
+      "finance": {
+        "tuition_fee": 500,
+        "paid": 400,
+        "balance": 100
+      }
+    }
+  },
+  {
+    "photo": "https://history.ubc.ca/wp-content/uploads/sites/23/2020/01/Kevin-website.jpg",
+    "student": {
+      "student_id": "ST10006",
+      "name": "Vichea",
+      "gender": "Male",
+      "dob": "2004-06-07",
+      "email": "vichea@example.com",
+"phone": "012311223",
+      "academic": {
+        "year": "Year 1",
+        "major": "Computer Science",
+        "gpa": 3.55,
+        "courses": [
+          {"code": "ETEC CENTER", "name": "Programming II"},
+          {"code": "RUPP", "name": "Database Systems"}
+        ]
+      },
+      "attendance": {
+        "2025-09-15": "Present",
+        "2025-09-16": "Present"
+      },
+      "finance": {
+        "tuition_fee": 500,
+        "paid": 300,
+        "balance": 200
+      }
+    }
+  },
+  {
+    "photo": "https://www.avanse.com/blogs/images/next-top-8.jpg",
+    "student": {
+      "student_id": "ST10007",
+      "name": "Sophea",
+      "gender": "Female",
+      "dob": "2003-09-10",
+      "email": "sophea@example.com",
+      "phone": "012322334",
+      "academic": {
+        "year": "Year 1",
+        "major": "Computer Science",
+        "gpa": 3.62,
+        "courses": [
+          {"code": "ETEC CENTER", "name": "Web Development"},
+          {"code": "RUPP", "name": "Database Systems"}
+        ]
+      },
+    "attendance": {
+        "2025-09-15": "Present",
+        "2025-09-16": "Present"
+      },
+      "finance": {
+        "tuition_fee": 500,
+        "paid": 300,
+        "balance": 200
+      }
+    }
+  },
+   {
+    "photo": "https://www.bssc.edu.au/wp-content/uploads/2018/06/Alex-Short.jpg",
+    "student": {
+      "student_id": "ST10008",
+      "name": "kimsan",
+      "gender": "Male",
+      "dob": "2004-05-12",
+      "email": "kimsan@example.com",
+      "phone": "0126474556",
+      "academic": {
+        "year": "Year 1",
+        "major": "Computer Science",
+        "gpa": 3.65,
+        "courses": [
+          {"code": "ETEC CENTER", "name": "Programming I"},
+          {"code": "RUPP", "name": "Database Systems"}
+        ]
+      },
+      "attendance": {
+        "2025-09-15": "Present",
+        "2025-09-16": "Absent"
+      },
+      "finance": {
+        "tuition_fee": 500,
+        "paid": 250,
+        "balance": 250
+      }
+    }
+  },
+  {
+    "photo": "https://www.bssc.edu.au/wp-content/uploads/2018/06/Alex-Short.jpg",
+    "student": {
+      "student_id": "ST10009",
+      "name": "Chanthy",
+      "gender": "Female",
+      "dob": "2007-08-21",
+      "email": "chanthy@example.com",
+      "phone": "012365765",
+      "academic": {
+        "year": "Year 1",
+        "major": "Computer Science",
+        "gpa": 3.70,
+        "courses": [
+          {"code": "ETEC CENTER", "name": "Programming II"},
+          {"code": "RUPP", "name": "Database Management"}
+        ]
+      },
+      "attendance": {
+        "2025-09-13": "Present",
+        "2025-09-16": "Present"
+      },
+      "finance": {
+        "tuition_fee": 500,
+        "paid": 250,
+        "balance": 250
+      }
+    }
+  },
+  {
+    "photo": "https://www.shutterstock.com/image-photo/joyful-happy-african-american-young-600nw-1470743384.jpg",
+    "student": {
+      "student_id": "ST10010",
+      "name": "Sopheak",
+      "gender": "Male",
+      "dob": "2007-07-10",
+      "email": "sopheak@example.com",
+      "phone": "012444890",
+      "academic": {
+        "year": "Year 1",
+        "major": "Computer Science",
+        "gpa": 3.80,
+        "courses": [
+          {"code": "ETEC CENTER", "name": "Programming I"},
+          {"code": "RUPP", "name": "Database Systems"}
+        ]
+      },
+      "attendance": {
+        "2025-09-15": "Absent",
+        "2025-09-12": "Present"
+      },
+      "finance": {
+        "tuition_fee": 500,
+        "paid": 350,
+        "balance": 150
+      }
+    }
+  },
+  {
+    "photo": "https://media.istockphoto.com/id/1409086709/photo/head-shot-portrait-student-guy-in-glasses-posing-in-library.jpg?s=612x612&w=0&k=20&c=72d-JKdXkYYHS0dqcn1BOuhwTxXqMyfFjGmmAcVe4rA=",
+    "student": {
+      "student_id": "ST10011",
+      "name": "Rith",
+      "gender": "Male",
+      "dob": "2005-08-25",
+      "email": "rith@example.com",
+      "phone": "012337775",
+      "academic": {
+        "year": "Year 1",
+        "major": "Computer Science",
+        "gpa": 3.90,
+        "courses": [
+          {"code": "ETEC CENTER", "name": "Web Development"},
+          {"code": "RUPP", "name": "Database Systems"}
+        ]
+      },
+      "attendance": {
+        "2025-09-15": "Present",
+        "2025-09-16": "Absent"
+      },
+      "finance": {
+        "tuition_fee": 500,
+        "paid": 250,
+        "balance": 250
+      }
+    }
+  },
+  {
+    "photo": "https://www.law.northwestern.edu/academics/degree-programs/msl/graphics/student-profile-aaditya.png",
+    "student": {
+      "student_id": "ST10012",
+      "name": "vuthy",
+      "gender": "Male",
+      "dob": "2007-03-21",
+      "email": "vuthy@example.com",
+      "phone": "0109888",
+      "academic": {
+        "year": "Year 1",
+        "major": "Computer Science",
+        "gpa": 3.95,
+        "courses": [
+          {"code": "ETEC CENTER", "name": "Programming I"},
+          {"code": "RUPP", "name": "Database Management"}
+        ]
+      },
+      "attendance": {
+        "2025-09-15": "Present",
+        "2025-09-16": "Present"
+      },
+      "finance": {
+        "tuition_fee": 500,
+        "paid": 400,
+        "balance": 100
+      }
+    }
+  },
+   {
+    "photo": "https://img.freepik.com/premium-photo/portrait-young-happy-latin-student-standing-classroom-looking-camera_562687-3027.jpg",
+    "student": {
+      "student_id": "ST10013",
+      "name": "kimlong",
+      "gender": "Male",
+      "dob": "2004-05-12",
+      "email": "kimlong@example.com",
+      "phone": "0123499878",
+      "academic": {
+        "year": "Year 1",
+        "major": "Computer Science",
+        "gpa": 3.65,
+        "courses": [
+          {"code": "ETEC CENTER", "name": "Programming I"},
+          {"code": "RUPP", "name": "Database Systems"}
+        ]
+      },
+      "attendance": {
+        "2025-09-15": "Present",
+        "2025-09-16": "Absent"
+      },
+      "finance": {
+        "tuition_fee": 500,
+        "paid": 300,
+        "balance": 200
+      }
+    }
+  },
+  {
+    "photo": "https://static.vecteezy.com/system/resources/thumbnails/047/830/002/small_2x/young-man-in-checkered-shirt-writing-in-a-notebook-at-desk-focused-on-studies-ideal-for-education-and-academic-themes-png.png",
+    "student": {
+      "student_id": "ST10014",
+      "name": "Sovan",
+      "gender": "Male",
+      "dob": "2004-08-21",
+      "email": "vanna@example.com",
+      "phone": "012389985",
+      "academic": {
+        "year": "Year 1",
+        "major": "Computer Science",
+        "gpa": 3.78,
+        "courses": [
+          {"code": "ETEC CENTER", "name": "Programming II"},
+          {"code": "RUPP", "name": "Database Management"}
+        ]
+      },
+      "attendance": {
+        "2025-09-15": "Present",
+        "2025-09-16": "Present"
+      },
+      "finance": {
+        "tuition_fee": 500,
+        "paid": 400,
+        "balance": 100
+      }
+    }
+  },
+  {
+    "photo": "https://gimgs2.nohat.cc/thumb/f/640/asish-indian-student-boy-png-png-image-transparent-png-free--comdlpng6964982.jpg",
+    "student": {
+      "student_id": "ST10015",
+      "name": "Vuth",
+      "gender": "Male",
+      "dob": "2006-05-10",
+      "email": "vuth@example.com",
+      "phone": "012367890",
+      "academic": {
+        "year": "Year 1",
+        "major": "Computer Science",
+        "gpa": 3.50,
+        "courses": [
+          {"code": "ETEC CENTER", "name": "Programming I"},
+          {"code": "RUPP", "name": "Database Systems"}
+        ]
+      },
+      "attendance": {
+        "2025-09-15": "Absent",
+        "2025-09-16": "Present"
+      },
+      "finance": {
+        "tuition_fee": 500,
+        "paid": 350,
+        "balance": 150
+      }
+    }
+  },
+  {
+    "photo": "https://img.freepik.com/free-photo/portrait-young-student-happy-be-back-university_23-2148586557.jpg?semt=ais_incoming&w=740&q=80",
+    "student": {
+      "student_id": "ST10016",
+      "name": "kiry",
+      "gender": "Famale",
+      "dob": "2005-03-15",
+      "email": "kiry@example.com",
+      "phone": "012394855",
+      "academic": {
+        "year": "Year 1",
+        "major": "Computer Science",
+        "gpa": 3.60,
+        "courses": [
+          {"code": "ETEC CENTER", "name": "Web Development"},
+          {"code": "RUPP", "name": "Database Systems"}
+        ]
+      },
+      "attendance": {
+        "2025-09-15": "Present",
+        "2025-09-16": "Absent"
+      },
+      "finance": {
+        "tuition_fee": 500,
+        "paid": 250,
+        "balance": 250
+      }
+    }
+  },
+  {
+    "photo": "https://img.freepik.com/free-photo/close-up-smiley-woman-library_23-2149204737.jpg?semt=ais_incoming&w=740&q=80",
+    "student": {
+      "student_id": "ST10017",
+      "name": "Mony",
+      "gender": "Famale",
+      "dob": "2004-12-01",
+      "email": "mony@example.com",
+      "phone": "01294748",
+      "academic": {
+        "year": "Year 1",
+        "major": "Computer Science",
+        "gpa": 3.75,
+        "courses": [
+          {"code": "ETEC CENTER", "name": "Programming I"},
+          {"code": "RUPP", "name": "Database Management"}
+        ]
+      },
+      "attendance": {
+        "2025-09-15": "Present",
+        "2025-09-16": "Present"
+      },
+      "finance": {
+        "tuition_fee": 500,
+        "paid": 400,
+        "balance": 100
+      }
+    }
+  },
+  {
+    "photo": "https://cdn.prod.website-files.com/6584d9f09c54f1e2bb8ce440/687458f69596d5c6c42c590f_second%20program%20in%20Canada.png",
+    "student": {
+      "student_id": "ST10018",
+      "name": "virak",
+      "gender": "Male",
+      "dob": "2006-09-10",
+      "email": "virak@example.com",
+      "phone": "012388934",
+      "academic": {
+        "year": "Year 1",
+        "major": "Computer Science",
+        "gpa": 3.42,
+        "courses": [
+          {"code": "ETEC CENTER", "name": "Web Development"},
+          {"code": "RUPP", "name": "Database Systems"}
+        ]
+      },
+      "attendance": {
+        "2025-09-15": "Absent",
+        "2025-09-16": "Present"
+      },
+      "finance": {
+        "tuition_fee": 500,
+        "paid": 350,
+        "balance": 150
+      }
+    }
+  },
+  {
+    "photo": "https://www.shutterstock.com/image-photo/young-student-woman-isolated-on-260nw-1932261497.jpg",
+    "student": {
+      "student_id": "ST10019",
+      "name": "Sela",
+      "gender": "Famale",
+      "dob": "2008-12-01",
+      "email": "sela@example.com",
+      "phone": "012375948",
+      "academic": {
+        "year": "Year 1",
+        "major": "Computer Science",
+        "gpa": 3.75,
+        "courses": [
+          {"code": "ETEC CENTER", "name": "Programming I"},
+          {"code": "RUPP", "name": "Database Management"}
+        ]
+      },
+      "attendance": {
+        "2025-09-15": "Present",
+        "2025-09-16": "Present"
+      },
+      "finance": {
+        "tuition_fee": 500,
+        "paid": 400,
+        "balance": 100
+      }
+    }
+  },
+  {
+    "photo": "https://img.freepik.com/free-photo/horizontal-portrait-smiling-happy-young-pleasant-looking-female-wears-denim-shirt-stylish-glasses-with-straight-blonde-hair-expresses-positiveness-poses_176420-13176.jpg?semt=ais_incoming&w=740&q=80",
+    "student": {
+      "student_id": "ST10020",
+      "name": "Chenda",
+      "gender": "Famale",
+      "dob": "2007-09-10",
+      "email": "chenda@example.com",
+      "phone": "0123987934",
+      "academic": {
+        "year": "Year 1",
+        "major": "Computer Science",
+        "gpa": 3.42,
+        "courses": [
+          {"code": "ETEC CENTER", "name": "Web Development"},
+          {"code": "RUPP", "name": "Database Systems"}
+        ]
+      },
+      "attendance": {
+        "2025-09-15": "Absent",
+        "2025-09-16": "Present"
+      },
+      "finance": {
+        "tuition_fee": 500,
+        "paid": 350,
+        "balance": 150
+      }
+    }
+  }
+  ]  
